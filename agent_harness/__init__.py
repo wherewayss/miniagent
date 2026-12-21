@@ -1,1 +1,0 @@
-"""Minimal local Agent Harness."""
